@@ -16,4 +16,10 @@ router.get('/', async (req, res) => {
   });
 });
 
+/* GET todos metadata */
+router.get('/statistics', async (_, res) => {
+  const todos = await redis.get("added_todos")
+  res.send({ added_todos: todos ?? 0 })
+})
+
 module.exports = router;

@@ -25,12 +25,6 @@ router.post('/', async (req, res) => {
   res.send(todo);
 });
 
-/* GET todos metadata */
-router.get('/statistics', async (_, res) => {
-  const todos = await redis.get("added_todos")
-  res.send({ added_todos: todos ?? 0 })
-})
-
 const singleRouter = express.Router();
 
 const findByIdMiddleware = async (req, res, next) => {
