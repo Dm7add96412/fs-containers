@@ -22,4 +22,8 @@ router.get('/statistics', async (_, res) => {
   res.send({ added_todos: todos ?? 0 })
 })
 
+router.get('/test', async (req, res) => {
+  res.send({ test_text: "does this appear now? What about now?" })
+})
+
 module.exports = router;
