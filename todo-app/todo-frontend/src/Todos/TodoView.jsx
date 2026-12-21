@@ -9,7 +9,6 @@ const TodoView = () => {
 
   const refreshTodos = async () => {
     const { data } = await axios.get('/todos')
-    console.log(data)
     setTodos(data)
   }
 
@@ -37,7 +36,7 @@ const TodoView = () => {
 
   return (
     <>
-      <h1>Todos!</h1>
+      <h1>Todos! Jipii!</h1>
       <Form createTodo={createTodo} />
       <List todos={todos} deleteTodo={deleteTodo} completeTodo={completeTodo} />
     </>

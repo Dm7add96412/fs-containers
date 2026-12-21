@@ -23,7 +23,7 @@ router.get('/statistics', async (_, res) => {
 })
 
 router.get('/test', async (req, res) => {
-  res.send({ test_text: "does this appear now? What about now?" })
+  res.send({ test_text: "does this appear now? What about now? No mites vieläkö laitetaan täältä tulemaan?" })
 })
 
 module.exports = router;

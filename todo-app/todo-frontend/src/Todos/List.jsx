@@ -13,8 +13,8 @@ const TodoList = ({ todos, deleteTodo, completeTodo }) => {
   return (
     <>
       {todos.map(todo => 
-        <ToDo onClickComplete={onClickComplete} onClickDelete={onClickDelete} key={todo.text} todo={todo}/>
-      ).reduce((acc, cur) => [...acc, <hr />, cur], [])}
+        <ToDo onClickComplete={onClickComplete} onClickDelete={onClickDelete} key={todo._id} todo={todo}/>
+      ).reduce((acc, cur) => [...acc, <hr key={`hr-${cur.key}`}/>, cur], [])}
     </>
   )
 }
