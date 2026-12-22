@@ -6,8 +6,9 @@ services:
       dockerfile: dev.Dockerfile
     volumes:
       - ./todo-frontend:/usr/src/app
-    environment:
-      - VITE_BACKEND_URL=/api/
+      - /usr/src/app/node_modules
+    # environment:
+    #   - VITE_BACKEND_URL=/api/
     # ports:
     #   - 3210:5173
     container_name: todo-frontend-main

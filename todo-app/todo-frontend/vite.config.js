@@ -5,7 +5,7 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   server: {
-    allowedHosts: ['frontend', 'localhost'],
+    allowedHosts: ['frontend', 'app', 'localhost', 'backend'],
   },
   test: {
     environment: 'jsdom',
