@@ -19,10 +19,10 @@ router.get('/', async (req, res) => {
 /* GET todos metadata */
 router.get('/statistics', async (_, res) => {
   const todos = await redis.get("added_todos")
-  res.send({ added_todos: todos ?? 0 })
+  res.send({ added_todos: Number(todos) ?? 0 })
 })
 
-router.get('/test', async (req, res) => {
+router.get('/test', async (_, res) => {
   res.send({ test_text: "does this appear now? What about now? No mites vieläkö laitetaan täältä tulemaan?" })
 })
 

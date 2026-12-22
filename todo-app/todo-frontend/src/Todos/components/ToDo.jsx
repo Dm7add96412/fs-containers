@@ -7,7 +7,7 @@ const SingleTodo = ({ onClickDelete, onClickComplete, todo }) => {
             </span>
             <span>
                 <button onClick={onClickDelete(todo)}> Delete </button>
-                {!todo.done && <button onClick={onClickComplete(todo)}> Set as done </button>}
+                <button onClick={onClickComplete(todo)}> {todo.done ? 'Set as done' : 'Set as not done'} </button>
             </span>
         </>
     )

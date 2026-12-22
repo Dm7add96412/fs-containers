@@ -13,6 +13,7 @@ const TodoView = () => {
   }
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     refreshTodos()
   }, [])
 
@@ -29,7 +30,7 @@ const TodoView = () => {
   const completeTodo = async (todo) => {
     await axios.put(`/todos/${todo._id}`, {
       text: todo.text,
-      done: true
+      done: !todo.done
     })
     refreshTodos()
   }
